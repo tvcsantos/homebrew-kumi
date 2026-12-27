@@ -15,6 +15,7 @@ cask "kumi" do
     strategy :github_latest
   end
 
+  conflicts_with cask: "kumi@rc"
   depends_on macos: :ventura
 
   app "Kumi.app"

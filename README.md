@@ -23,6 +23,17 @@ Gatekeeper quarantine attribute after install so the app opens normally.
 The cask tracks the latest release of the
 [kumi repository](https://github.com/tvcsantos/kumi).
 
+### Release candidates
+
+The `kumi@rc` cask tracks release candidates, and moves on to the final
+release once it ships. Both casks install `Kumi.app`, so uninstall one before
+installing the other (your settings are kept):
+
+```sh
+brew uninstall --cask kumi
+brew install --cask tvcsantos/kumi/kumi@rc
+```
+
 ## License
 
 [MIT](LICENSE)
