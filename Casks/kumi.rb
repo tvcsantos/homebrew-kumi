@@ -7,7 +7,7 @@ cask "kumi" do
 
   url "https://github.com/tvcsantos/kumi/releases/download/v#{version}/Kumi-#{version}-#{arch}.dmg"
   name "Kumi"
-  desc "Browse MCP servers and install them into coding agents"
+  desc "Browse MCP servers and Agent Skills and install them into AI tools"
   homepage "https://tiago.santos.com.pt/kumi/"
 
   livecheck do

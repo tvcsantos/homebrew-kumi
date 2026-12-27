@@ -1,8 +1,9 @@
 # homebrew-kumi
 
-Homebrew tap for [Kumi](https://tiago.santos.com.pt/kumi/) - an MCP
-marketplace: browse MCP servers and install them into Claude, VS Code,
-Cursor, Codex and GitHub Copilot.
+Homebrew tap for [Kumi](https://tiago.santos.com.pt/kumi/) - a desktop
+marketplace for MCP servers and [Agent Skills](https://agentskills.io):
+browse them and install them into the AI tools you use, such as Claude Code,
+VS Code, Cursor, Codex and GitHub Copilot.
 
 ## Install
 
