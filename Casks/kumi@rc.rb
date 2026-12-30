@@ -1,9 +1,9 @@
 cask "kumi@rc" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.14.0-rc.5"
-  sha256 arm:   "35bfde571d03f84d1e1d1e7b2d97eb7142574fb772a6072bc036972091f141ef",
-         intel: "32bf85402b72b7b97c5d2d3516e1cc1f4c74f99ce4cf46cbf2db116affd7d8cb"
+  version "0.14.0"
+  sha256 arm:   "8f8f614f3aa40a84b11ffbbca8866ef91740f7a1d36230f91fb60329a21b5011",
+         intel: "d320ef100564536412a724b27a377b2b62133cf4e1202dd4ccfbed6531e5c43a"
 
   url "https://github.com/tvcsantos/kumi/releases/download/v#{version}/Kumi-#{version}-#{arch}.dmg"
   name "Kumi"
